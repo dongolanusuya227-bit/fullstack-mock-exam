@@ -1,0 +1,45 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightpink;
+    color: #333;
+    }
+
+a {
+    text-decoration: none;
+    color: red;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+#button{
+    background-color: lightpink;
+    padding: 5px;
+}
+
+#movieinfobox{
+    margin-right: 29cm;
+    padding-left: 9px;
+    padding-top: 9px;
+    padding-bottom:9px;
+}
+
+#boxfordata{
+
+    margin: 10px;
+
+
+}
+
+
